@@ -10,7 +10,7 @@ android {
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.mitumbasales.recyclerviews"
+        applicationId = "com.mitumbasales.recyclerview"
         minSdk = 24
         targetSdk = 36
         versionCode = 1
